@@ -1,0 +1,20 @@
+{
+  "name": "novacart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NOVACART - Full-Stack E-Commerce Web Application (THIRANEX Internship Project)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "prisma:generate": "npm --prefix backend run prisma:generate",
+    "prisma:migrate": "npm --prefix backend run prisma:migrate",
+    "prisma:seed": "npm --prefix backend run prisma:seed",
+    "db:start": "powershell -NoProfile -Command \"& \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\pgsql\\bin\\pg_ctl.exe\\\" -D \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\data\\\" -l \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\postgres.log\\\" -o \\\"-p 5432\\\" start\"",
+    "db:stop": "powershell -NoProfile -Command \"& \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\pgsql\\bin\\pg_ctl.exe\\\" -D \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\data\\\" stop\"",
+    "db:status": "powershell -NoProfile -Command \"& \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\pgsql\\bin\\pg_ctl.exe\\\" -D \\\"$env:LOCALAPPDATA\\Programs\\PostgreSQL\\17\\data\\\" status\"",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test"
+  }
+}
